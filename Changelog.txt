@@ -432,3 +432,9 @@ Version 2.0:
 
 - Digitamamon finisher improvement patch
 
+23/11/26:
+
+- Added a new secret seed
+
+- Fixed an issue with MetalGarurumon's status bubble 
+

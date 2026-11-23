@@ -12,7 +12,7 @@ For anyone who wants to ask questions or want help with modding:
 
 ## Digimon World Vice
 
-I have created a hack which mostly includes the changes shown in this repository (Last update 09/08/26).
+I have created a hack which mostly includes the changes shown in this repository (Last update 23/11/26).
 
 [New installer + randomizer (Vice 2.2)](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/New_Installer)
 
